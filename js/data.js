@@ -28,16 +28,16 @@ const LISTINGS =
       42.348605,
       18.766956
     ],
+    "images": [
+      "img/listings/ko-26-001p/01.jpg",
+      "img/listings/ko-26-001p/02.jpg"
+    ],
     "short": "Участок в районе Котор: участок 1367 м².",
     "desc": "Участок в районе Котор: участок 1367 м². Описание сформировано из проверенных полей CRM; дополнительные характеристики уточняются у риелтора.",
     "features": [],
     "photos": 2,
     "hue": 162,
-    "disclosure": "public",
-    "images": [
-      "img/listings/ko-26-001p/01.jpg",
-      "img/listings/ko-26-001p/02.jpg"
-    ]
+    "disclosure": "public"
   },
   {
     "id": "bd-26-026r",
