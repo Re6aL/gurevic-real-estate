@@ -7,6 +7,39 @@
 const LISTINGS =
 [
   {
+    "id": "ko-26-001p",
+    "objectId": "KO-26-001P",
+    "title": "Участок — Котор",
+    "crmTitle": null,
+    "type": "land",
+    "kind": "land",
+    "section": "buy",
+    "deal": "sale",
+    "location": "Котор",
+    "districtKey": "kotor",
+    "price": 200000,
+    "landArea": 1367,
+    "texts": {
+      "card": {},
+      "description": {},
+      "location": {}
+    },
+    "coords": [
+      42.348605,
+      18.766956
+    ],
+    "short": "Участок в районе Котор: участок 1367 м².",
+    "desc": "Участок в районе Котор: участок 1367 м². Описание сформировано из проверенных полей CRM; дополнительные характеристики уточняются у риелтора.",
+    "features": [],
+    "photos": 2,
+    "hue": 162,
+    "disclosure": "public",
+    "images": [
+      "img/listings/ko-26-001p/01.jpg",
+      "img/listings/ko-26-001p/02.jpg"
+    ]
+  },
+  {
     "id": "bd-26-026r",
     "objectId": "BD-26-026R",
     "title": "Коммерческое помещение, Будва",
